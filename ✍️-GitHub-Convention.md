@@ -28,7 +28,16 @@ gitGraph
     merge dev-fe
 ```
 
-## Issue Labels
+## Commit
+
+- 하나의 기능에 대해서 구현과 테스트를 묶어서 commit해요.
+
+## Issue
+- Assignees를 명시해야 해요.
+- 주어진 템플릿을 사용하여 형식을 지켜요.
+- 기능 관련 Issue라면 GitHub Project와 연동해요.
+
+### Issue Labels
 
 | Label| 설명  |
 |:---------:|:---------:|
@@ -44,7 +53,9 @@ gitGraph
 |⚙setting|개발 환경 설정|
 |:white_check_mark: test|테스트 관련|
 
+## PullRequest
 
-## Commit 단위
-
-- 하나의 기능에 대해서 구현과 테스트를 묶어서 commit해요.
+- 제목은 "[#issue] 제목"으로 작성해요.
+- merge 전에 코드 리뷰를 진행해요.
+- merge 전에 2개의 approve를 받아야해요.
+- 템플릿으로 형식을 지켜요.
