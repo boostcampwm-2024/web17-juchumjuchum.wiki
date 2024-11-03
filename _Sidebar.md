@@ -30,3 +30,7 @@
 ## 🗣️ 발표
 
 - [🌑 1주차 발표](https://www.figma.com/deck/S8TP211opcu1mqHsWnSGY5/1%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C?node-id=1-581&t=JrJ4ofJ8IkawEXng-1)
+
+## 개발 위키
+
+- [🖌 Ncloud 설정 과정](🖌%EF%B8%8F-Ncloud-설정-과정)
