@@ -5,15 +5,13 @@
 [✍ GitHub Convention](https://github.com/boostcampwm-2024/web17-juchumjuchum/wiki/%E2%9C%8D%EF%B8%8F-GitHub-Convention)
 
 ## 📚 회의록
-<details>
-  <summary><h3>🔴 인터미션</h3></summary>
+### 🔴 인터미션
 
 - [241023](https://github.com/boostcampwm-2024/web17-juchumjuchum/wiki/241023-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 - [241024](https://github.com/boostcampwm-2024/web17-juchumjuchum/wiki/241024-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-</details>
-<details>
-  <summary><h3>🟠 1주차</h3></summary>
+
+### 🟠 1주차
 
 - [241028](https://github.com/boostcampwm-2024/web17-juchumjuchum/wiki/241028-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
@@ -22,7 +20,7 @@
 - [241030](https://github.com/boostcampwm-2024/web17-juchumjuchum/wiki/241030-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 - [241031](https://github.com/boostcampwm-2024/web17-juchumjuchum/wiki/241031-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-</details>
+
 ## 💭 회고
 
 [🌱 1주차 회고](https://github.com/boostcampwm-2024/web17-juchumjuchum/wiki/Week1-%ED%9A%8C%EA%B3%A0)
