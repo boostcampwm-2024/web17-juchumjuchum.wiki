@@ -36,6 +36,8 @@ gitGraph
 - Assignees를 명시해야 해요.
 - 주어진 템플릿을 사용하여 형식을 지켜요.
 - 기능 관련 Issue라면 GitHub Project와 연동해요.
+- Feature Issue에서 FE, BE가 불분명하면 담당자가 얘기를 나누고 분리해요.
+- Story Issue는 해당하는 Issue들이 완료되면 수동으로 Close해요.
 
 ### Issue Labels
 
@@ -52,6 +54,7 @@ gitGraph
 |🔨 refactor|리팩토링|
 |⚙setting|개발 환경 설정|
 |:white_check_mark: test|테스트 관련|
+|story|태스크들을 포함하는 스토리|
 
 ## PullRequest
 
