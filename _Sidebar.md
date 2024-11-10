@@ -18,9 +18,12 @@
 - [241030](241030-회의록)
 - [241031](241031-회의록)
 
+### 🟡 2주차
+
 ## 💭 회고
 
 - [🌱 1주차 회고](Week1-회고)
+- [🌱 2주차 회고](Week1-회고)
 
 ## 🧑‍🤝‍🧑 멘토링
 
@@ -30,6 +33,7 @@
 ## 🗣️ 발표
 
 - [🌑 1주차 발표](https://www.figma.com/deck/S8TP211opcu1mqHsWnSGY5/1%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C?node-id=1-34&t=JrJ4ofJ8IkawEXng-1)
+- [🌘 2주차 발표](https://www.figma.com/slides/lYQZD6WhXuIyHL9H4Y9aIi/2%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C?node-id=1-30&node-type=slide&t=RC1DjU6tyy1Ba7Gp-0)
 
 ## 개발 위키
 
