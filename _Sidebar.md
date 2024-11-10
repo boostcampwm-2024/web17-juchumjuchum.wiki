@@ -32,7 +32,7 @@
 
 - [0️⃣ 멘토링 킥오프 일지](https://www.notion.so/boostcamp-wm/08a6fdb9491446df84c768314146aaa4?pvs=4)
 - [1️⃣ 1주차 멘토링 일지](https://www.notion.so/boostcamp-wm/1-6e8c98402c024a618bbb9a7da1cc7658?pvs=4)
-
+- [2️⃣ 2주차 멘토링 일지](https://dev-sunghwki.notion.site/2-4d430b80701d43ec8aa81a13d8056d32?pvs=4)
 ## 🗣️ 발표
 
 - [🌑 1주차 발표](https://www.figma.com/deck/S8TP211opcu1mqHsWnSGY5/1%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C?node-id=1-34&t=JrJ4ofJ8IkawEXng-1)
