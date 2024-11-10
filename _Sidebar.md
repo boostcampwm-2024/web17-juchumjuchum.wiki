@@ -44,3 +44,4 @@
 - [📖 ORM 기술스택 비교](📖--ORM-기술스택-비교)
 - [⛏️ Node WebSocket 파고들기](⛏️-Node-WebSocket-파고들기)
 - [✏️ TypeORM Datasource mock 만들기](✏️-TypeORM-Datasource-mock-만들기)
+- [🚩 FE 기술 선택이유)(🚩-FE-기술-선택이유)
