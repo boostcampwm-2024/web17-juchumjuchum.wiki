@@ -45,4 +45,4 @@
 - [⛏️ Node WebSocket 파고들기](⛏️-Node-WebSocket-파고들기)
 - [✏️ TypeORM Datasource mock 만들기](✏️-TypeORM-Datasource-mock-만들기)
 - [🚩 FE 기술 선택이유](🚩-FE-기술-선택이유)
-- [✨ 차트의 반응형 구현과 useRef 타입 문제)(✨-차트의-반응형-구현과-useRef-타입-문제)
+- [✨ 차트의 반응형 구현과 useRef 타입 문제](✨-차트의-반응형-구현과-useRef-타입-문제)
