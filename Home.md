@@ -8,7 +8,7 @@
 <br/>
 
 <div align="center">
-<a href="https://dev-sunghwki.notion.site/95d18b1ae29e4cd984d711426efe84f7?pvs=4" target="_blank">노션</a> &nbsp; | &nbsp;  <a href="https://juchum.info" target="_blank">배포 주소</a> &nbsp; | &nbsp; <a href="https://www.figma.com/design/g24Tzu1RQUtANxwSYyP8HA/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85?node-id=11-2&t=O2Vt04TqwOkzH7A2-1" target="_blank">피그마</a>
+<a href="https://dev-sunghwki.notion.site/95d18b1ae29e4cd984d711426efe84f7?pvs=4">노션</a> &nbsp; | &nbsp;  <a href="https://juchum.info">배포 주소</a> &nbsp; | &nbsp; <a href="https://www.figma.com/design/g24Tzu1RQUtANxwSYyP8HA/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85?node-id=11-2&t=O2Vt04TqwOkzH7A2-1">피그마</a> | &nbsp; <a href="https://www.notion.so/dev-sunghwki/dbc60c7ba80343feb9ff06f37e36599b?v=38640bc31d6b4964bbf771af046b1ac8&pvs=4">개발위키</a>
 </div>
 
 <br/>
