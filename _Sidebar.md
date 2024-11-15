@@ -57,6 +57,7 @@
 
 - [🌑 1주차 발표](https://www.figma.com/deck/S8TP211opcu1mqHsWnSGY5/1%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C?node-id=1-34&t=JrJ4ofJ8IkawEXng-1)
 - [🌘 2주차 발표](https://www.figma.com/slides/lYQZD6WhXuIyHL9H4Y9aIi/2%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C?node-id=1-30&node-type=slide&t=RC1DjU6tyy1Ba7Gp-0)
+- [🌗 3주차 발표](https://dev-sunghwki.notion.site/3-13e5391afaa6809e9a5ed7d6b00fb9ac?pvs=4)
 
 ## 개발 위키
 
