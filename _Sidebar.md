@@ -54,6 +54,7 @@
 - [0️⃣ 멘토링 킥오프 일지](https://www.notion.so/boostcamp-wm/08a6fdb9491446df84c768314146aaa4?pvs=4)
 - [1️⃣ 1주차 멘토링 일지](https://www.notion.so/boostcamp-wm/1-6e8c98402c024a618bbb9a7da1cc7658?pvs=4)
 - [2️⃣ 2주차 멘토링 일지](https://dev-sunghwki.notion.site/2-4d430b80701d43ec8aa81a13d8056d32?pvs=4)
+- [3️⃣ 3주차 멘토링 일지](https://www.notion.so/boostcamp-wm/3-06d40717a44d4b0aaa9370c9adfeb93c?pvs=4)
 
 ## 🗣️ 발표
 
