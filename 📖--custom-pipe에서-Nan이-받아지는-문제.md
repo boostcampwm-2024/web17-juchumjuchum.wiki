@@ -1,4 +1,4 @@
-## custom pipe에서 Nan이 받아지는 문제
+# custom pipe에서 Nan이 받아지는 문제
 ## 어떤 문제인가요?
 
 ```tsx
