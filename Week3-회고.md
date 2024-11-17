@@ -2,7 +2,7 @@
 
 ### KEEP
 
-- 설민님 어디가세요 빨리 KEEP해줘요 - KEEP 하겠습니다 !
+- 설민님을 KEEP 하기
 
 ### PROBLEM
 
