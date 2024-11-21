@@ -47,7 +47,10 @@
 
 ## ⚙ 서버 아키텍처
 
-![image](https://github.com/user-attachments/assets/20b8290a-ba93-4549-a35c-df7c58f4eef0)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1343a1fd-98e4-4355-b3c1-f053984c5374", width="500">
+</p>
+
 
 
 <br/>
