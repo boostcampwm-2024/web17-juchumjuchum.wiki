@@ -83,3 +83,4 @@
 - [🤠 RabbitMQ로 분산 서버에게 메시지를 분배하기](🤠-RabbitMQ로-분산-서버에게-메시지를-분배하기)
 - [☁️ oauth ID range 문제](☁️-oauth-ID-range-문제)
 - [📖 custom pipe에서 Nan이 받아지는 문제](📖--custom-pipe에서-Nan이-받아지는-문제)
+- [📁 zod 도입하기](📁-zod-도입하기)
