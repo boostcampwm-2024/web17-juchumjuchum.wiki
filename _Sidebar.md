@@ -114,6 +114,6 @@
 - [☁️ oauth ID range 문제](☁️-oauth-ID-range-문제)
 - [📖 custom pipe에서 Nan이 받아지는 문제](📖--custom-pipe에서-Nan이-받아지는-문제)
 - [📁 zod 도입하기](📁-zod-도입하기)
-- [🪒 nest Websocket에 세션이 안된다고?](🪒-nest-Websocket에-세션이-안된다고?)
+- [🪒 nest Websocket에 세션이 안된다고?](🪒-nest-Websocket에-세션이-안된다고%3F)
 - [🏴 nginx websocket 연결 시 문제 발생](🏴-nginx-websocket-연결-시-문제-발생)
 - [🆘 WebPush 구현](🆘-WebPush-구현)
