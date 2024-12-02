@@ -4,6 +4,32 @@
 - [📏 그라운드 룰](https://github.com/boostcampwm-2024/web17-juchumjuchum/wiki/%F0%9F%93%8F-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [✍ GitHub Convention](https://github.com/boostcampwm-2024/web17-juchumjuchum/wiki/%E2%9C%8D%EF%B8%8F-GitHub-Convention)
 
+## 개발 위키
+
+- [🖌 Ncloud 설정 과정](🖌%EF%B8%8F-Ncloud-설정-과정)
+- [📖 ORM 기술스택 비교](📖--ORM-기술스택-비교)
+- [⛏️ Node WebSocket 파고들기](⛏️-Node-WebSocket-파고들기)
+- [✏️ TypeORM Datasource mock 만들기](✏️-TypeORM-Datasource-mock-만들기)
+- [🚩 FE 기술 선택이유](🚩-FE-기술-선택이유)
+- [✨ 차트의 반응형 구현과 useRef 타입 문제](✨-차트의-반응형-구현과-useRef-타입-문제)
+- [🐣 부모 요소의 상태에 따라 자식 요소도 스타일 변화 부여하기](🐣-부모-요소의-상태에-따라-자식-요소도-스타일-변화-부여하기)
+- [🤠 RabbitMQ로 분산 서버에게 메시지를 분배하기](🤠-RabbitMQ로-분산-서버에게-메시지를-분배하기)
+- [☁️ oauth ID range 문제](☁️-oauth-ID-range-문제)
+- [📖 custom pipe에서 Nan이 받아지는 문제](📖--custom-pipe에서-Nan이-받아지는-문제)
+- [📁 zod 도입하기](📁-zod-도입하기)
+- [🪒 nest Websocket에 세션이 안된다고?](🪒-nest-Websocket에-세션이-안된다고%3F)
+- [🏴 nginx websocket 연결 시 문제 발생](🏴-nginx-websocket-연결-시-문제-발생)
+- [🆘 WebPush 구현](🆘-WebPush-구현)
+
+## 🗣️ 발표
+
+- [🌑 1주차 발표](https://www.figma.com/deck/S8TP211opcu1mqHsWnSGY5/1%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C?node-id=1-34&t=JrJ4ofJ8IkawEXng-1)
+- [🌘 2주차 발표](https://www.figma.com/deck/lYQZD6WhXuIyHL9H4Y9aIi/2%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C?node-id=1-30&node-type=slide&viewport=-156%2C-151%2C0.72&t=Eln46GcCpAhptjZU-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)
+- [🌗 3주차 발표](https://dev-sunghwki.notion.site/3-13e5391afaa6809e9a5ed7d6b00fb9ac?pvs=4)
+- [🌔 4주차 발표](https://dev-sunghwki.notion.site/4-08f9a96f5b044cfdbcb0a17d662c3f05?pvs=4)
+- [🌕 5주차 발표](https://www.figma.com/deck/PVzb4Rz70wfxc60jrBa5xO/5%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C?node-id=1-30&node-type=slide&viewport=-116%2C-124%2C0.68&t=t8wjt76sZSzRiZPv-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)
+- [🌝 최종 발표]()
+
 ## 📚 회의록
 
 <details>
@@ -81,7 +107,6 @@
 - [🌱 5주차 회고](Week5-회고)
 - [🌱 6주차 회고](Week6-회고)
 
-
 ## 🧑‍🤝‍🧑 멘토링
 
 - [0️⃣ 멘토링 킥오프 일지](https://www.notion.so/boostcamp-wm/08a6fdb9491446df84c768314146aaa4?pvs=4)
@@ -91,29 +116,3 @@
 - [3️⃣ 5주차 멘토링 일지](https://www.notion.so/boostcamp-wm/Web17-5883b42efa9e45f5a810cf3d8577014b?pvs=4)
 
 
-## 🗣️ 발표
-
-- [🌑 1주차 발표](https://www.figma.com/deck/S8TP211opcu1mqHsWnSGY5/1%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C?node-id=1-34&t=JrJ4ofJ8IkawEXng-1)
-- [🌘 2주차 발표](https://www.figma.com/deck/lYQZD6WhXuIyHL9H4Y9aIi/2%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C?node-id=1-30&node-type=slide&viewport=-156%2C-151%2C0.72&t=Eln46GcCpAhptjZU-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)
-- [🌗 3주차 발표](https://dev-sunghwki.notion.site/3-13e5391afaa6809e9a5ed7d6b00fb9ac?pvs=4)
-- [🌔 4주차 발표](https://dev-sunghwki.notion.site/4-08f9a96f5b044cfdbcb0a17d662c3f05?pvs=4)
-- [🌕 5주차 발표](https://www.figma.com/deck/PVzb4Rz70wfxc60jrBa5xO/5%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C?node-id=1-30&node-type=slide&viewport=-116%2C-124%2C0.68&t=t8wjt76sZSzRiZPv-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)
-- [🌝 최종 발표]()
-
-
-## 개발 위키
-
-- [🖌 Ncloud 설정 과정](🖌%EF%B8%8F-Ncloud-설정-과정)
-- [📖 ORM 기술스택 비교](📖--ORM-기술스택-비교)
-- [⛏️ Node WebSocket 파고들기](⛏️-Node-WebSocket-파고들기)
-- [✏️ TypeORM Datasource mock 만들기](✏️-TypeORM-Datasource-mock-만들기)
-- [🚩 FE 기술 선택이유](🚩-FE-기술-선택이유)
-- [✨ 차트의 반응형 구현과 useRef 타입 문제](✨-차트의-반응형-구현과-useRef-타입-문제)
-- [🐣 부모 요소의 상태에 따라 자식 요소도 스타일 변화 부여하기](🐣-부모-요소의-상태에-따라-자식-요소도-스타일-변화-부여하기)
-- [🤠 RabbitMQ로 분산 서버에게 메시지를 분배하기](🤠-RabbitMQ로-분산-서버에게-메시지를-분배하기)
-- [☁️ oauth ID range 문제](☁️-oauth-ID-range-문제)
-- [📖 custom pipe에서 Nan이 받아지는 문제](📖--custom-pipe에서-Nan이-받아지는-문제)
-- [📁 zod 도입하기](📁-zod-도입하기)
-- [🪒 nest Websocket에 세션이 안된다고?](🪒-nest-Websocket에-세션이-안된다고%3F)
-- [🏴 nginx websocket 연결 시 문제 발생](🏴-nginx-websocket-연결-시-문제-발생)
-- [🆘 WebPush 구현](🆘-WebPush-구현)
