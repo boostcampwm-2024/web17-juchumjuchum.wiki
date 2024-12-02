@@ -41,7 +41,7 @@ const fetchGraphData = (logicalRange) => {
 
 <br/>
 
-하지만 서버에서 받아온 응답값을 관리하기 위해 `tanstack query`로 관리하고, 누적을 위해 `useState`로 관리한다는 게 번거로웠다. 
+하지만 서버에서 받아온 응답값을 관리하기 위해 `tanstack query`로 관리하고, 누적을 위해 `useState`로 관리한다는 게 번거로울 것이다. 
 
 그래서 이미 구현되어 있진 않은지 다시 한번 살펴보니, `useInfiniteQuery`는 응답값에 이미 데이터를 누적하여 저장하고 있었다.
 
