@@ -6,32 +6,37 @@
 
 ## 개발 위키
 
-- [🖌 Ncloud 설정 과정](🖌%EF%B8%8F-Ncloud-설정-과정)
-- [📖 ORM 기술스택 비교](📖--ORM-기술스택-비교)
-- [⛏️ Node WebSocket 파고들기](⛏️-Node-WebSocket-파고들기)
-- [✏️ TypeORM Datasource mock 만들기](✏️-TypeORM-Datasource-mock-만들기)
+### `FE`
 - [🚩 FE 기술 선택이유](🚩-FE-기술-선택이유)
 - [✨ 차트의 반응형 구현과 useRef 타입 문제](✨-차트의-반응형-구현과-useRef-타입-문제)
 - [🐣 부모 요소의 상태에 따라 자식 요소도 스타일 변화 부여하기](🐣-부모-요소의-상태에-따라-자식-요소도-스타일-변화-부여하기)
-- [🤠 RabbitMQ로 분산 서버에게 메시지를 분배하기](🤠-RabbitMQ로-분산-서버에게-메시지를-분배하기)
-- [☁️ oauth ID range 문제](☁️-oauth-ID-range-문제)
-- [📖 custom pipe에서 Nan이 받아지는 문제](📖--custom-pipe에서-Nan이-받아지는-문제)
 - [📁 zod 도입하기](📁-zod-도입하기)
-- [🪒 nest Websocket에 세션이 안된다고?](🪒-nest-Websocket에-세션이-안된다고%3F)
-- [🏴 nginx websocket 연결 시 문제 발생](🏴-nginx-websocket-연결-시-문제-발생)
-- [🆘 WebPush 구현](🆘-WebPush-구현)
 - [🔖 useInfiniteQuery를 사용한 그래프 무한스크롤 구현](🔖-useInfiniteQuery를-사용한-그래프-무한스크롤-구현)
 - [🎫 사용자의 시점 변화 없는 그래프 스크롤 구현하기](🎫-사용자의-시점-변화-없는-그래프-스크롤-구현하기)
 - [🧪 수많은 그래프 데이터 요청을 어떻게 줄일까](🧪-수많은-그래프-데이터-요청을-어떻게-줄일까)
-- [🧊 우선순위 큐로 요청 제어하기](🧊-우선순위-큐로-요청-제어하기)
-- [💢 private DB 서버에 접속하지 못하는 현상](💢-private-DB-서버에-접속하지-못하는-현상)
 - [🌚 다크모드에서 새로고침 시 라이트모드가 잠깐 보이는 문제](🌚-다크모드에서-새로고침-시-라이트모드가-잠깐-보이는-문제)
-- [🛠️ 인프라 기술 스택 선택 이유](🛠️-인프라-기술-스택-선택-이유)
+
+
+### `BE`
 - [📡 BE 기술 선택 이유](📡-BE-기술-선택-이유)
+- [⛏️ Node WebSocket 파고들기](⛏️-Node-WebSocket-파고들기)
+- [✏️ TypeORM Datasource mock 만들기](✏️-TypeORM-Datasource-mock-만들기)
+- [☁️ oauth ID range 문제](☁️-oauth-ID-range-문제)
+- [📖 custom pipe에서 Nan이 받아지는 문제](📖--custom-pipe에서-Nan이-받아지는-문제)
+- [🪒 nest Websocket에 세션이 안된다고?](🪒-nest-Websocket에-세션이-안된다고%3F)
+- [🏴 nginx websocket 연결 시 문제 발생](🏴-nginx-websocket-연결-시-문제-발생)
+- [🆘 WebPush 구현](🆘-WebPush-구현)
+- [🧊 우선순위 큐로 요청 제어하기](🧊-우선순위-큐로-요청-제어하기)
 - [🔌 외부 서비스를 관리하는 방법](🔌-외부-서비스를-관리하는-방법)
 - [🥳 typeorm을 이용한 FCM 알림 서비스](🥳-typeorm을-이용한-FCM-알림-서비스)
 - [🚦 다중 유저 동시성 제어 ‐ 싱글톤, 뮤텍스](🚦-다중-유저-동시성-제어-‐-싱글톤,-뮤텍스)
 
+### `Infra`
+- [🛠️ 인프라 기술 스택 선택 이유](🛠️-인프라-기술-스택-선택-이유)
+- [🖌 Ncloud 설정 과정](🖌%EF%B8%8F-Ncloud-설정-과정)
+- [📖 ORM 기술스택 비교](📖--ORM-기술스택-비교)
+- [🤠 RabbitMQ로 분산 서버에게 메시지를 분배하기](🤠-RabbitMQ로-분산-서버에게-메시지를-분배하기)
+- [💢 private DB 서버에 접속하지 못하는 현상](💢-private-DB-서버에-접속하지-못하는-현상)
 
 ## 🗣️ 발표
 
