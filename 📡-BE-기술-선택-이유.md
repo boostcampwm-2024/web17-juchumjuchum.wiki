@@ -1,4 +1,4 @@
-# [[NestJS](https://nestjs.com/)](https://nestjs.com/)
+# [NestJS](https://nestjs.com/)
 
 ### 구조화된 개발 환경
 
@@ -9,7 +9,7 @@
 - NestJS는 타입스크립트 기반으로 작성되어, 정적 타입 검사를 통해 안정적인 코드 작성을 지원한다.
 - 상호간의 리뷰를 원활하게 진행하고, FE와 BE간의 단절이 아닌 코드리뷰를 진행할 수 있게 타입스크립트를 채택했다.
 
-# [[TypeORM](https://typeorm.io/)](https://typeorm.io/)
+# [TypeORM](https://typeorm.io/)
 
 ### 데이터베이스 추상화
 
@@ -23,7 +23,7 @@
 
 - `NestJS`와의 통합이 용이하며, 데코레이터 기반의 개발 방식으로 코드 가독성이 크게 향상된다.
 
-# [[Socket.IO](https://socket.io/)](https://socket.io/)
+# [Socket.IO](https://socket.io/)
 
 ### 실시간 양방향 통신
 
