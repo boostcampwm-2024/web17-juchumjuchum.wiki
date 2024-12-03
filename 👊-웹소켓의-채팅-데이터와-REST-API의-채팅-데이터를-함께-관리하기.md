@@ -96,16 +96,9 @@ export const useGetChatList = ({
       pages: [...data.pages].flatMap((page) => page.chats),
       pageParams: [...data.pageParams],
     }),
-    staleTime: 1000 * 60 * 5,
   });
 };
 ```
-
-- staleTime을 지정한 이유
-    - 일단 실시간데이터는 웹소켓으로 받고 있기 때문에 staleTime을 0으로 둘 필요가 없다고 생각했다.
-    - 좋아요 수가 업데이트 되는 것도 웹소켓이 하고 있다.
-    - 정렬 방법(order)과 주식id가 변경될 때마다 쿼리는 다시 실행될 것이다.
-    - 따라서 계속해서 요청을 보낼 필요가 없고 어느정도 캐싱할 필요성을 느꼈다.
 
 <br/>
 
