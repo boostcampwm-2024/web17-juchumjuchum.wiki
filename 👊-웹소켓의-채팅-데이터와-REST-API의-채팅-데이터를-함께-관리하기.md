@@ -111,20 +111,11 @@ const { fetchNextPage, data, status, isFetching, hasNextPage } =
     order,
   });
 
-// 정렬을 하여 데이터가 변한다면 새롭게 저장해야한다.
-useEffect(() => {
-  if (status === 'success') {
-    setChatData(data.pages.flat());
-  }
-}, [data, status]);
-```
-
-```tsx
 // IntersectionObserver에 의해 감지되면 실행
 const fetchMoreChats = () => {
   fetchNextPage(); // 다음 페이지 실행
 
-	// 응답이 성공적이면 데이터 저장
+  // 응답이 성공적이면 데이터 저장
   if (status === 'success') {
     setChatData(data.pages);
   }
@@ -134,7 +125,26 @@ const { ref } = useInfiniteScroll({
   onIntersect: fetchMoreChats,
   hasNextPage,
 });
+
+
 ```
+
+- useGetChatList를 불러온다.
+- observer를 통해 특정 영역에 닿는 것을 감지하고 데이터를 패칭한다.
+
+
+```tsx
+// 정렬을 하여 데이터가 변한다면 새롭게 저장해야한다.
+useEffect(() => {
+  if (status === 'success') {
+    setChatData(data.pages.flat());
+  }
+}, [data, status]);
+```
+- 보통 무한스크롤은 observer로 감지되면 fetchNextPage를 실행하는데, 정렬로 인한 데이터 변경은 따로 감지하지 못한다.
+- 따라서 useEffect로 감싸서 데이터가 변화하면 새로 저장한다.
+
+
 
 ```tsx
 const handleChat = useCallback((message: ChatDataResponse | ChatData) => {
