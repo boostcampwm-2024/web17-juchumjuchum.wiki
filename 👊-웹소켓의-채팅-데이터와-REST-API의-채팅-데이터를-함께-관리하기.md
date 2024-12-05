@@ -10,7 +10,7 @@
 
 이 `chatData`에는 웹소켓이 제공하는 최신 채팅 20개와, 무한스크롤해서 가져오는 rest api의 채팅 데이터를 누적하여 저장한다.
 
-![image](https://github.com/user-attachments/assets/7072c892-96ee-4979-a779-bbd7014761b9)
+<img src="https://github.com/user-attachments/assets/7072c892-96ee-4979-a779-bbd7014761b9" width="500"/>
 
 <br/>
 
