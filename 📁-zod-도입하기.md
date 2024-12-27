@@ -142,7 +142,7 @@ safeParse의 리턴값으로는 `{ success: true; data: T; } | { success: false;
 
 **참고자료**
 
-[zod로 유효성 검증과 타입 선언의 두마리 토끼 잡기](https://www.daleseo.com/zod/)(https://www.daleseo.com/zod/)
+[zod로 유효성 검증과 타입 선언의 두마리 토끼 잡기](https://www.daleseo.com/zod/)
 
 [타입스크립트를 쓰는데도 유효성 검증이 필요할까?](https://www.daleseo.com/zod-why-validation/)
 
